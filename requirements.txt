@@ -1,2 +1,7 @@
 streamlit>=1.30
 pandas>=2.0
+numpy
+scipy
+astropy
+itur>=0.4.0
+openpyxl
